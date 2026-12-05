@@ -10,7 +10,7 @@ import {
 
 /**
  * Serves the /api routes from the Vite dev/preview server with the same
- * handlers as the Vercel functions, so `npm run dev` works without a separate
+ * handlers as the Vercel functions, so `pnpm dev` works without a separate
  * API server. Without this, Vite answers /api/clash with the source of
  * api/clash.js.
  */

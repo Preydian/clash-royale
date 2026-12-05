@@ -1,0 +1,6 @@
+# Dependencies allowed to run install scripts. Anything not listed fails the
+# install, so a new script gets reviewed before it runs.
+allowBuilds:
+  # Its script only checks that the platform binary is there, and pnpm
+  # installs that binary as an optional dependency anyway.
+  esbuild: false
